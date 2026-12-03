@@ -9,7 +9,7 @@ play-offs and statistics, entered by hand or imported from data sources. The app
 - `SportTables3.cer`: the certificate the app is signed with
 
 Sport Tables 3 runs on Windows 10 (version 1809 or later) and Windows 11, on an x64 PC. The older releases
-keep their notes here; only the latest ones have files to download.
+keep their notes here; only the latest has files to download.
 
 ## Installing
 
