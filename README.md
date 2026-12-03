@@ -3,7 +3,7 @@
 Releases of Sport Tables 3, a Windows app for league seasons: schedules, results, standings, cross tables,
 play-offs and statistics, entered by hand or imported from data sources. The app checks this page for updates.
 
-**[Download the latest release](https://github.com/jevgenijb/ST3-releases/releases/latest)**: two files.
+**[Download the latest release](../../releases/latest)**: two files.
 
 - `SportTables3_<version>_x64.msix`: the app
 - `SportTables3.cer`: the certificate the app is signed with
@@ -36,14 +36,15 @@ settings are kept, and there is no need to uninstall first.
 
 The certificate only needs installing again when a release says it has changed.
 
-### Moving from a version signed by jevgenijb
+### Moving from an earlier version
 
 From 1.3.0.0 the app is published and signed by **Sport Tables 3**, with a new certificate (thumbprint
-`03638BAE3C0F5530FDAEDBE36FDFAA65919C6118`, valid until December 2031). Earlier versions said **jevgenijb**,
-and to Windows the new one is another app: it installs beside the old one rather than over it. Once, then:
+`03638BAE3C0F5530FDAEDBE36FDFAA65919C6118`, valid until December 2031). Earlier versions were signed with another
+certificate, valid until October 2031, and to Windows the new one is another app: it installs beside the old one rather than over it. Once, then:
 
 1. Install the new `SportTables3.cer` as in steps 1–3 of **Installing**.
-2. Uninstall the old Sport Tables 3 (Settings > Apps > Installed apps), whose publisher is jevgenijb.
+2. Uninstall the old Sport Tables 3 (Settings > Apps > Installed apps): the one whose publisher
+   isn't Sport Tables 3.
 3. Double-click the new `.msix`.
 
 Your season files are kept; the app's settings start afresh (choose the season files folder, language and theme
@@ -52,8 +53,8 @@ again).
 ## Uninstalling
 
 Open **Settings > Apps > Installed apps**, find **Sport Tables 3** and choose **Uninstall**. To remove the
-certificate too, run `certlm.msc`, open **Trusted People > Certificates** and delete **Sport Tables 3**, and
-**jevgenijb** too if an older version was installed (there may be more than one; delete them all).
+certificate too, run `certlm.msc`, open **Trusted People > Certificates** and delete **Sport Tables 3**, and the
+earlier certificate too if an earlier version was installed (there may be more than one; delete them all).
 
 ## If it won't install
 
